@@ -1,0 +1,217 @@
+/* Reaproveita os tokens visuais da loja pública */
+:root {
+  --color-bg: #0d0912;
+  --color-bg-alt: #150f1d;
+  --color-surface: #1c1623;
+  --color-surface-alt: #241b2c;
+  --color-border: rgba(201, 162, 39, 0.35);
+
+  --color-gold: #c9a227;
+  --color-gold-light: #e8d9a0;
+  --color-wine: #5b1f33;
+  --color-wine-light: #7a2c45;
+
+  --color-text: #ede4d3;
+  --color-text-muted: #b3a690;
+
+  --font-display: "Gill Sans", "Gill Sans MT", "Trebuchet MS", sans-serif;
+  --font-body: "Gill Sans", "Trebuchet MS", sans-serif;
+
+  --radius: 6px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h2 { font-family: var(--font-display); color: var(--color-gold-light); margin: 0 0 6px; }
+
+/* =========================================================
+   CABEÇALHO
+   ========================================================= */
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px 28px;
+  border-bottom: 1px solid var(--color-border);
+  background: rgba(13, 9, 18, 0.92);
+}
+.admin-brand {
+  color: var(--color-gold-light);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+}
+.admin-title {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.admin-back {
+  color: var(--color-gold);
+  text-decoration: none;
+  font-size: 0.88rem;
+}
+.admin-back:hover { color: var(--color-gold-light); }
+
+/* =========================================================
+   LAYOUT
+   ========================================================= */
+.admin-main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.admin-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 26px 26px 28px;
+}
+
+.admin-hint {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin: 0 0 20px;
+}
+
+/* =========================================================
+   FORMULÁRIO
+   ========================================================= */
+.field { margin-bottom: 16px; display: flex; flex-direction: column; gap: 6px; }
+
+label {
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: var(--color-gold);
+  text-transform: uppercase;
+}
+
+input, textarea {
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 10px 12px;
+  resize: vertical;
+}
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.15);
+}
+
+.btn-submit {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--color-wine), var(--color-wine-light));
+  color: var(--color-gold-light);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: transform 200ms ease, box-shadow 200ms ease, opacity 200ms ease;
+}
+.btn-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(122, 44, 69, 0.4); }
+.btn-submit:disabled { opacity: 0.6; cursor: progress; transform: none; }
+
+.form-feedback {
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+  min-height: 1.2em;
+}
+.form-feedback.success { color: #8fd6a6; }
+.form-feedback.error { color: #d98a8a; }
+
+/* =========================================================
+   LISTA DE POÇÕES
+   ========================================================= */
+.potions-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 560px;
+  overflow-y: auto;
+}
+
+.potion-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+}
+
+.potion-row img {
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.potion-row-info { flex: 1; min-width: 0; }
+.potion-row-info strong {
+  display: block;
+  font-size: 0.92rem;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.potion-row-info span {
+  font-size: 0.82rem;
+  color: var(--color-gold);
+}
+
+.btn-delete {
+  background: transparent;
+  border: 1px solid rgba(217, 138, 138, 0.5);
+  color: #d98a8a;
+  border-radius: var(--radius);
+  padding: 7px 12px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 200ms ease;
+}
+.btn-delete:hover { background: rgba(217, 138, 138, 0.12); }
+.btn-delete:disabled { opacity: 0.5; cursor: progress; }
+
+.list-state {
+  text-align: center;
+  padding: 30px 10px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+.list-state.is-error { color: #d98a8a; }
+
+@media (max-width: 760px) {
+  .admin-main { grid-template-columns: 1fr; }
+}

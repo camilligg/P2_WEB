@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poções e Soluções — Alquimia desde 1867</title>
+  <meta name="description" content="Poções e Soluções, loja de poções mágicas fundada em 1867 no Beco da Última Saída." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="site-header" id="topo">
+    <div class="header-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-seal" aria-hidden="true">
+          <svg viewBox="0 0 60 60" width="36" height="36">
+            <circle cx="30" cy="30" r="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="30" cy="30" r="22" fill="none" stroke="currentColor" stroke-width="1"/>
+            <text x="30" y="35" text-anchor="middle" font-size="14" fill="currentColor" font-family="serif">1867</text>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Poções &amp; Soluções</span>
+          <span class="brand-slogan">Alquimia, mistério e um pouco de bom senso</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#inicio">Início</a>
+        <a href="#historia">História</a>
+        <a href="#pocoes">Poções</a>
+        <a href="#contato">Contato</a>
+        <a href="admin.html" class="nav-admin">Administração</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Beco da Última Saída, nº 13</p>
+          <h1>Frascos que guardam <span>segredos</span> desde 1867.</h1>
+          <p class="hero-text">
+            Há mais de cento e cinquenta anos a família Merigold destila poções para
+            quem busca o extraordinário — do brilho de uma boa ideia ao silêncio
+            de uma verdade escondida. Cada frasco é selado à mão, à luz de vela.
+          </p>
+          <a href="#pocoes" class="btn btn-primary">Conheça nossas poções</a>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <svg viewBox="0 0 320 360" class="potion-illustration">
+            <defs>
+              <linearGradient id="liquidGradient" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e8d9a0" />
+                <stop offset="55%" stop-color="#c9a227" />
+                <stop offset="100%" stop-color="#5b1f33" />
+              </linearGradient>
+              <radialGradient id="glow" cx="50%" cy="45%" r="60%">
+                <stop offset="0%" stop-color="#c9a227" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="#c9a227" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <circle cx="160" cy="190" r="150" fill="url(#glow)" />
+
+            <!-- gargalo -->
+            <rect x="140" y="40" width="40" height="55" rx="4" fill="#241b2c" stroke="#c9a227" stroke-width="2"/>
+            <!-- rolha -->
+            <rect x="146" y="22" width="28" height="22" rx="5" fill="#7a5230" stroke="#c9a227" stroke-width="1.5"/>
+
+            <!-- corpo do frasco -->
+            <path d="M140 95
+                     L140 140
+                     C 90 170, 55 220, 55 270
+                     C 55 320, 105 350, 160 350
+                     C 215 350, 265 320, 265 270
+                     C 265 220, 230 170, 180 140
+                     L180 95 Z"
+                  fill="#1c1623" stroke="#c9a227" stroke-width="2.5"/>
+
+            <!-- líquido -->
+            <path d="M70 250
+                     C 70 215, 95 190, 130 175
+                     L 190 175
+                     C 225 190, 250 215, 250 250
+                     C 250 305, 205 335, 160 335
+                     C 115 335, 70 305, 70 250 Z"
+                  fill="url(#liquidGradient)" opacity="0.9"/>
+
+            <!-- bolhas -->
+            <circle cx="135" cy="230" r="5" fill="#ede4d3" opacity="0.7"/>
+            <circle cx="170" cy="260" r="3.5" fill="#ede4d3" opacity="0.6"/>
+            <circle cx="150" cy="290" r="4.5" fill="#ede4d3" opacity="0.5"/>
+            <circle cx="190" cy="215" r="3" fill="#ede4d3" opacity="0.6"/>
+
+            <!-- rótulo -->
+            <rect x="110" y="245" width="100" height="46" rx="3" fill="#0d0912" stroke="#c9a227" stroke-width="1.2" opacity="0.85"/>
+            <text x="160" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#e8d9a0">Poções &amp;</text>
+            <text x="160" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#e8d9a0">Soluções</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <span></span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 0 L11 8 L8 16 L5 8 Z" fill="currentColor"/></svg><span></span>
+    </div>
+
+    <!-- ===== HISTÓRIA ===== -->
+    <section class="historia" id="historia">
+      <div class="historia-inner">
+        <div class="historia-texto reveal">
+          <p class="eyebrow">Fundada em 1867</p>
+          <h2>A tradição da família Merigold</h2>
+          <p>
+            Tudo começou com Annabelle Merigold, a primeira de seu nome a transformar
+            o porão úmido de uma antiga botica no Beco da Última Saída em um laboratório
+            de alquimia. Diziam os vizinhos que ela conversava com os vapores das
+            caldeiras como quem troca receitas com uma velha amiga.
+          </p>
+          <p>
+            Geração após geração, os Merigold guardaram seus cadernos de fórmulas
+            em tinta de carvalho, transmitindo não apenas o ofício, mas o cuidado:
+            cada poção carrega um pouco da paciência de quem a destilou. Mais de
+            cento e cinquenta anos depois, a loja segue de portas abertas — agora
+            também na internet, para quem não consegue chegar até o Beco.
+          </p>
+        </div>
+
+        <div class="historia-galeria reveal">
+          <figure class="frame frame-1">
+            <img src="assets/images/frascos-antigos.jpg" alt="Frascos de poções antigas em prateleira de madeira" loading="lazy" onerror="this.closest('figure').classList.add('frame-fallback')">
+            <figcaption>Frascos antigos</figcaption>
+          </figure>
+          <figure class="frame frame-2">
+            <img src="assets/images/livros-de-magia.jpg" alt="Livros de magia empilhados sobre uma mesa" loading="lazy" onerror="this.closest('figure').classList.add('frame-fallback')">
+            <figcaption>Livros de magia</figcaption>
+          </figure>
+          <figure class="frame frame-3">
+            <img src="assets/images/laboratorio-alquimia.jpg" alt="Laboratório de alquimia antigo com caldeirões" loading="lazy" onerror="this.closest('figure').classList.add('frame-fallback')">
+            <figcaption>O laboratório original</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <span></span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 0 L11 8 L8 16 L5 8 Z" fill="currentColor"/></svg><span></span>
+    </div>
+
+    <!-- ===== CATÁLOGO ===== -->
+    <section class="catalogo" id="pocoes">
+      <div class="catalogo-inner">
+        <p class="eyebrow center">Nosso catálogo</p>
+        <h2 class="center">Poções disponíveis</h2>
+
+        <div id="potionsGrid" class="potions-grid" aria-live="polite">
+          <!-- Cards inseridos dinamicamente via JavaScript (app.js) -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="site-footer" id="contato">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h3>Poções &amp; Soluções</h3>
+        <p>Beco da Última Saída, nº 13</p>
+        <p>Loja fundada em 1867</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contato</h3>
+        <p>Email: contato@pocoesesolucoes.com</p>
+        <p>Telefone: (99) 99999-9999</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Redes sociais</h3>
+        <p><a href="#" onclick="return false;">@pocoesesolucoes</a> — Instagram</p>
+        <p><a href="#" onclick="return false;">/pocoesesolucoes</a> — Facebook</p>
+      </div>
+    </div>
+    <p class="footer-bottom">© 1867–2026 Poções e Soluções. Todos os feitiços reservados.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
